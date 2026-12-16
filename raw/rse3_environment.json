@@ -1,0 +1,27 @@
+{
+  "op_budget": 3000,
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "pool_limit": 8,
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "seeds": [
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
+  ],
+  "sha256": {
+    "PREREGISTRATION.md": "b35907003908963e782877bb6b684a149cf8eda6b6f16557b339005a2932d2b7",
+    "domains.py": "2834d6961dd9a8595828593200d68f4286d84190a983262786991f95bb2c5ff9",
+    "rse3_engine.py": "4d057deee032bb3d6eff666ec74b1f423f64da98aa70be3d0eed8c9c7c9fb714",
+    "run_rse3.py": "e4800214f8af8f3235809ed41de0e349addfe715664b23b0061218f7350cb136",
+    "target_engine.py": "fffa4c6528ed15007bde7838a4ec1c740b3b96a464d15f8d2b40443115d3ccef"
+  },
+  "timestamp_utc": "2026-12-16T12:48:27Z",
+  "wall_s": 93.1379389190115
+}

@@ -1,0 +1,32 @@
+{
+  "LC_G0_BASE": {
+    "first_candidate_hidden_correct": 0,
+    "mean_hidden_correct_candidates": 0.0,
+    "mean_pool": 2.3727272727272726,
+    "mean_train_correct_candidates": 2.3727272727272726,
+    "mean_unique_programs": 2.3727272727272726,
+    "ops": 1152216,
+    "tasks": 440,
+    "tasks_with_hidden_correct_candidate": 0
+  },
+  "LC_G1_CACHE": {
+    "first_candidate_hidden_correct": 10,
+    "mean_hidden_correct_candidates": 0.18181818181818182,
+    "mean_pool": 2.8181818181818183,
+    "mean_train_correct_candidates": 2.8181818181818183,
+    "mean_unique_programs": 2.8181818181818183,
+    "ops": 1127704,
+    "tasks": 440,
+    "tasks_with_hidden_correct_candidate": 10
+  },
+  "LC_G2_INVERSE": {
+    "first_candidate_hidden_correct": 10,
+    "mean_hidden_correct_candidates": 0.18181818181818182,
+    "mean_pool": 2.8181818181818183,
+    "mean_train_correct_candidates": 2.8181818181818183,
+    "mean_unique_programs": 2.8181818181818183,
+    "ops": 1127704,
+    "tasks": 440,
+    "tasks_with_hidden_correct_candidate": 10
+  }
+}
