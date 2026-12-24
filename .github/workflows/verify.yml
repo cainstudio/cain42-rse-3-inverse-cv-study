@@ -12,4 +12,5 @@ jobs:
         with: {python-version: "3.12"}
       - run: sha256sum --strict -c SHA256SUMS
       - run: python -B verifier/verify_rse3_offline.py
+      - run: python -B verifier/run_unmodified.py
       - run: python -B verifier/replay_engine.py --logic --jobs 4

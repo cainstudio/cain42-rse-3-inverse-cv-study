@@ -11,10 +11,13 @@ Python 3.10 or newer, no packages, no network.
 ```sh
 sha256sum --quiet -c SHA256SUMS                       # the files are the published ones
 python3 -B verifier/verify_rse3_offline.py            # recorded numbers agree with each other
-python3 -B verifier/replay_engine.py --logic --jobs 4 # runs the engine again: about 30 seconds on 4 cores
+python3 -B verifier/run_unmodified.py                 # runs the unmodified engine: Grid2D, about 10 seconds
+python3 -B verifier/replay_engine.py --logic --jobs 4 # both outcomes without a clock, and LogicCirc: about 30 seconds on 4 cores
 ```
 
-The last command must end with `REPLAY PASS`: all 880 Grid2D rows and all 2,640 LogicCirc rows equal the published ones, in every field except CPU time.
+`run_unmodified.py` changes nothing in the engine and must end with `UNMODIFIED RERUN PASS`: all 880 Grid2D rows equal [corrected/grid2d_rows.jsonl](corrected/grid2d_rows.jsonl). **Those corrected rows replace the Grid2D table in `REPORT.md`.**
+
+`replay_engine.py` must end with `REPLAY PASS`: all 880 Grid2D rows and all 2,640 LogicCirc rows equal the originally published ones in `raw/`, in every field except CPU time.
 
 ## Why an outside rerun got other numbers (audit area 11)
 

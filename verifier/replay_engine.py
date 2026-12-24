@@ -7,6 +7,7 @@ dropped on another. The frozen engine is unchanged; this script takes the clock 
 both outcomes for each seed:
   KEEP  the time test never rejects a macro
   DROP  the time test always rejects a macro
+  NATURAL (used by run_unmodified.py) nothing is replaced; the clock decides, as in the original run
 Both are fully deterministic. A published seed is REPRODUCED if every row equals one of the two outcomes, in every field
 except cpu_s.
 
@@ -39,7 +40,7 @@ def grid(seed, mode):
 
     learn, proc = dom.generate_procedural(seed=seed, n_per_fam=2)
     alg = T.discover_algebraic_laws(dom)
-    T.synthesize_task = timed
+    if mode != "NATURAL": T.synthesize_task = timed
     try:
         lib, _ = T.mine_improved_library(dom, learn, R.OP_BUDGET, alg, evaluator=None, prefix="m_r3", max_unary=3, max_binary=2, use_inverses=True)
     finally:
